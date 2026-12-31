@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\exceptions\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\exceptions\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\order.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|solutionrelative:order.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\order.api\\services\\catalogclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|solutionrelative:order.api\\services\\catalogclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,8 +23,16 @@
       "RelativeMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|solutionrelative:order.api\\services\\icatalogclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\order.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|solutionrelative:order.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\exceptions\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\exceptions\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\order.api\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\order.api\\validation\\orderdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|solutionrelative:order.api\\validation\\orderdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\order.api\\order.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -43,10 +59,6 @@
       "RelativeMoniker": "D:0:0:{AE1BCB09-24CA-D326-7165-40629B7900EA}|Order.API\\Order.API.csproj|solutionrelative:order.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -57,10 +69,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\catalog.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\catalog.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6E99B50-0C70-B7A5-F688-5A07EA01B092}|Catalog.API\\Catalog.API.csproj|c:\\users\\tanks\\onedrive\\desktop\\labs\\sem-6\\.net\\catalog.api\\validation\\val_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -82,37 +90,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CatalogClient.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatalogClient.cs",
-              "RelativeDocumentMoniker": "Order.API\\Services\\CatalogClient.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatalogClient.cs",
-              "RelativeToolTip": "Order.API\\Services\\CatalogClient.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T12:40:42.242Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OrderDetail.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Models\\OrderDetail.cs",
-              "RelativeDocumentMoniker": "Order.API\\Models\\OrderDetail.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Models\\OrderDetail.cs",
-              "RelativeToolTip": "Order.API\\Models\\OrderDetail.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T12:38:17.871Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Catalog.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:05:37.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Exceptions\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Exceptions\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Exceptions\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "Catalog.API\\Exceptions\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwEgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T03:13:54.655Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -122,7 +130,7 @@
               "RelativeDocumentMoniker": "Order.API\\Controllers\\OrdersController.cs",
               "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Controllers\\OrdersController.cs",
               "RelativeToolTip": "Order.API\\Controllers\\OrdersController.cs",
-              "ViewState": "AgIAAKkAAAAAAAAAAAAQwIoAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAYwI4AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-29T05:35:52.296Z",
               "EditorCaption": ""
@@ -130,30 +138,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "OrderDtoValidator.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Validation\\OrderDtoValidator.cs",
-              "RelativeDocumentMoniker": "Order.API\\Validation\\OrderDtoValidator.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Validation\\OrderDtoValidator.cs",
-              "RelativeToolTip": "Order.API\\Validation\\OrderDtoValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T05:32:53.303Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "CatlogClient.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatlogClient.cs",
-              "RelativeDocumentMoniker": "Order.API\\Services\\CatlogClient.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatlogClient.cs",
-              "RelativeToolTip": "Order.API\\Services\\CatlogClient.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAwAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T05:31:12.263Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "ICatalogclient.cs",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\ICatalogclient.cs",
               "RelativeDocumentMoniker": "Order.API\\Services\\ICatalogclient.cs",
@@ -166,7 +150,96 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CatalogClient.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatalogClient.cs",
+              "RelativeDocumentMoniker": "Order.API\\Services\\CatalogClient.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatalogClient.cs",
+              "RelativeToolTip": "Order.API\\Services\\CatalogClient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T12:40:42.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppExceptions.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Exceptions\\AppExceptions.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Exceptions\\AppExceptions.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Exceptions\\AppExceptions.cs",
+              "RelativeToolTip": "Catalog.API\\Exceptions\\AppExceptions.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T03:10:59.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Order.API\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "Order.API\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T12:38:17.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Program.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Program.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Program.cs",
+              "RelativeToolTip": "Catalog.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T03:43:34.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Validation\\OrderDtoValidator.cs",
+              "RelativeDocumentMoniker": "Order.API\\Validation\\OrderDtoValidator.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Validation\\OrderDtoValidator.cs",
+              "RelativeToolTip": "Order.API\\Validation\\OrderDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T05:32:53.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CatlogClient.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatlogClient.cs",
+              "RelativeDocumentMoniker": "Order.API\\Services\\CatlogClient.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Services\\CatlogClient.cs",
+              "RelativeToolTip": "Order.API\\Services\\CatlogClient.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T05:31:12.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "Catalog.API\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T04:50:58.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Program.cs",
               "RelativeDocumentMoniker": "Order.API\\Program.cs",
@@ -178,7 +251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "Order.API.csproj",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Order.API.csproj",
               "RelativeDocumentMoniker": "Order.API\\Order.API.csproj",
@@ -190,19 +263,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Program.cs",
-              "RelativeDocumentMoniker": "Catalog.API\\Program.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Program.cs",
-              "RelativeToolTip": "Catalog.API\\Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T03:43:34.126Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "OrderDto.cs",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\DTOs\\OrderDto.cs",
               "RelativeDocumentMoniker": "Order.API\\DTOs\\OrderDto.cs",
@@ -214,7 +275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "Catalog.API.csproj",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Catalog.API.csproj",
               "RelativeDocumentMoniker": "Catalog.API\\Catalog.API.csproj",
@@ -226,7 +287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "OrderAuditLogsController.cs",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Order.API\\Controllers\\OrderAuditLogsController.cs",
               "RelativeDocumentMoniker": "Order.API\\Controllers\\OrderAuditLogsController.cs",
@@ -238,19 +299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProductDto.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\DTOs\\ProductDto.cs",
-              "RelativeDocumentMoniker": "Catalog.API\\DTOs\\ProductDto.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\DTOs\\ProductDto.cs",
-              "RelativeToolTip": "Catalog.API\\DTOs\\ProductDto.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAsAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T04:50:58.989Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Val_Product.cs",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Validation\\Val_Product.cs",
               "RelativeDocumentMoniker": "Catalog.API\\Validation\\Val_Product.cs",
@@ -262,7 +311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Catalog.API\\Properties\\launchSettings.json",
@@ -274,7 +323,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "Catalog.API",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Catalog.API.csproj",
               "RelativeDocumentMoniker": "Catalog.API\\Catalog.API.csproj",
@@ -285,7 +334,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\appsettings.json",
               "RelativeDocumentMoniker": "Catalog.API\\appsettings.json",
@@ -294,18 +343,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-24T03:38:28.376Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "Catalog.API\\Controllers\\ProductsController.cs",
-              "ToolTip": "C:\\Users\\tanks\\OneDrive\\Desktop\\LABS\\SEM-6\\.NET\\Catalog.API\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "Catalog.API\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAAHMAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T12:05:37.767Z"
             }
           ]
         }

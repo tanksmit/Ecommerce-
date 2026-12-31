@@ -3,6 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using Catalog.API.Models;
 using Catalog.API.Data;
 using FluentValidation;
+using Catalog.API.Exceptions;
 
 [Route("api/[controller]")]
 [ApiController]
@@ -11,6 +12,7 @@ public class ProductsController : ControllerBase
     #region Dependencies & Constructor
 
     private readonly CatalogDbContext _context;
+
     private readonly IValidator<Product> _validator;
 
     public ProductsController(CatalogDbContext context, IValidator<Product> validator)
@@ -38,7 +40,7 @@ public class ProductsController : ControllerBase
 
         if (product == null)
         {
-            return NotFound();
+            throw new NotFoundException($"product with id{id} was not found");
         }
 
         return product;
